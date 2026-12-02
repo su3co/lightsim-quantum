@@ -1,0 +1,169 @@
+{
+  "sections": [
+    {
+      "id": "start",
+      "title": "Start",
+      "pages": [
+        {
+          "file": "guide/install.md",
+          "title": "Install",
+          "summary": "Build the CLI and the Python package, with or without CUDA, and check the build."
+        },
+        {
+          "file": "guide/quickstart.md",
+          "title": "Quick start",
+          "summary": "Hong-Ou-Mandel interference, a gate and Gaussian boson sampling in Python, JSON and Rust."
+        },
+        {
+          "file": "features.md",
+          "title": "Features",
+          "summary": "What qINTERCONNECT and the open packages offer, what lightsim-quantum offers, and what it does not have."
+        }
+      ]
+    },
+    {
+      "id": "guide",
+      "title": "Guide",
+      "pages": [
+        {
+          "file": "guide/circuits.md",
+          "title": "Circuits",
+          "summary": "Components, S-parameter tables from lightsim and files, mode circuits, netlists, loss and Clements meshes."
+        },
+        {
+          "file": "guide/photons.md",
+          "title": "Photons",
+          "summary": "Fock states, partially distinguishable photons with spectra, measurement masks and detectors."
+        },
+        {
+          "file": "guide/gaussian.md",
+          "title": "Gaussian states",
+          "summary": "Squeezed, coherent and thermal states, photon statistics, threshold detection, homodyne, ring squeezers."
+        },
+        {
+          "file": "guide/sources.md",
+          "title": "Sources and detectors",
+          "summary": "Microring SFWM and SPDC pair sources, emitters, detector models."
+        },
+        {
+          "file": "guide/gates.md",
+          "title": "Gates",
+          "summary": "Heralded linear-optical gates, their Choi matrices, success and fidelity."
+        },
+        {
+          "file": "guide/lightsim.md",
+          "title": "With lightsim",
+          "summary": "Three devices simulated with lightsim and their quantum figures."
+        },
+        {
+          "file": "guide/inverse-design.md",
+          "title": "Inverse design",
+          "summary": "Quantum figures of merit with exact gradients as lightsim inverse-design objectives."
+        },
+        {
+          "file": "guide/gpu.md",
+          "title": "GPU",
+          "summary": "The CUDA kernels and when they pay."
+        },
+        {
+          "file": "guide/cli.md",
+          "title": "Command line",
+          "summary": "run, validate, bench, info, catalog."
+        }
+      ]
+    },
+    {
+      "id": "modules",
+      "title": "Methods",
+      "pages": [
+        {
+          "file": "modules/permanent.md",
+          "title": "Permanents",
+          "summary": "Glynn and Ryser with Gray codes, threads, repeated rows, GPU."
+        },
+        {
+          "file": "modules/hafnian.md",
+          "title": "Hafnians",
+          "summary": "Eigenvalue-trace hafnians, loop hafnians, torontonians."
+        },
+        {
+          "file": "modules/slos.md",
+          "title": "SLOS",
+          "summary": "All output amplitudes at once, on CPU and GPU."
+        },
+        {
+          "file": "modules/spectral.md",
+          "title": "Spectral engine",
+          "summary": "Multiphoton interference with spectra and frequency-dependent circuits."
+        },
+        {
+          "file": "modules/sources.md",
+          "title": "Source physics",
+          "summary": "Coupled-mode model of ring SFWM, threshold, squeezing, multi-pair statistics."
+        },
+        {
+          "file": "modules/differentiable.md",
+          "title": "Differentiable simulation",
+          "summary": "The reverse-mode tape, Gaussian and Fock layers with adjoints, validation against finite differences, MrMustard and lightsim."
+        },
+        {
+          "file": "modules/encodings.md",
+          "title": "Cat and GKP states",
+          "summary": "Sums of Gaussians, exact binned GKP decoding, and the GKP noise model measured against exact simulation."
+        },
+        {
+          "file": "modules/distillation.md",
+          "title": "Distillation",
+          "summary": "The 15-to-1 protocol's coherent fault model, its checks, and the differentiable factory figure of merit."
+        }
+      ]
+    },
+    {
+      "id": "reference",
+      "title": "Reference",
+      "pages": [
+        {
+          "file": "reference/json-spec.md",
+          "title": "JSON format",
+          "summary": "The lightsim-quantum/1 document and result format, sweeps and streaming."
+        },
+        {
+          "file": "reference/gamma.md",
+          "title": "API for gamma",
+          "summary": "The JSON/CLI, Rust and Python surfaces for the desktop app."
+        },
+        {
+          "file": "reference/rust-api.md",
+          "title": "Rust API",
+          "summary": "Modules and entry points of the Rust crates."
+        },
+        {
+          "file": "reference/python-api.md",
+          "title": "Python API",
+          "summary": "Functions and classes of the Python package."
+        },
+        {
+          "file": "validation.md",
+          "title": "Validation",
+          "summary": "Every model against an analytic result, per machine."
+        },
+        {
+          "file": "benchmarks.md",
+          "title": "Benchmarks",
+          "summary": "Against The Walrus, Strawberry Fields and Perceval on the same machines."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design notes",
+      "pages": [
+        {
+          "file": "design/quantum-factories.md",
+          "title": "Encodings and factories",
+          "summary": "Cat and GKP states, figures of merit, and a differentiable model of a 15-to-1 magic-state factory: what is exact, what is modelled, what it costs."
+        }
+      ]
+    }
+  ]
+}

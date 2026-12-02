@@ -1,0 +1,12 @@
+**/__pycache__/
+*.egg-info/
+*.pyd
+*.so
+.claude/
+.venv*/
+benchmarks/results/raw/
+dist/
+kernels/*/*.ll
+kernels/*/*.ptx
+python/lightsim_quantum/*.so
+target/
