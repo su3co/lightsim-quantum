@@ -1,5 +1,14 @@
 # lightsim-quantum
 
+> **lightsim-quantum is now part of lightsim.** From lightsim 0.1 the quantum
+> engine is the module `lightsim.quantum` of the lightsim package
+> (`pip install lightsim`; on the command line `lightsim quantum ...`). It is
+> developed in [github.com/su3co/lightsim](https://github.com/su3co/lightsim),
+> with its documentation under
+> [docs/quantum](https://github.com/su3co/lightsim/tree/main/docs/quantum).
+> This repository holds the history up to the merge and is archived: issues
+> and changes go to lightsim.
+
 [![license: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/su3co/lightsim-quantum/blob/main/LICENSE)
 [![version 0.1.0](https://img.shields.io/badge/version-0.1.0-orange)](https://github.com/su3co/lightsim-quantum/blob/main/Cargo.toml)
 [![CI](https://github.com/su3co/lightsim-quantum/actions/workflows/ci.yml/badge.svg)](https://github.com/su3co/lightsim-quantum/actions/workflows/ci.yml)
